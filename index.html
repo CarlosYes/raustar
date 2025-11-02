@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Screensaver</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <css-doodle><style>
+  @grid: 1 / 100vw 100vh / #000;
+  @seed: 1704604645213;
+  background-size: cover;
+  background-position: center;
+  background-image: @m10.@doodle800(
+    @grid: 200x1;
+    :container { animation: a 320s -@r(300s) linear infinite } 
+    @size: @iI(*8%);
+    border-radius: 50%;
+    background: @p(#63b7af,#abf0e9,#d4f3ef,#ee8572);
+    background: @p.m5(color-mix(in oklab, red @nN(*100%), blue));
+    @place: @plot(turn: 5; r: t*@iI(*10));
+    @random(.02) { background: @p(#fff, yellow); @shape: star; }
+    animation: o @r(5s, 10s) @r(-300s) linear infinite;
+    @keyframes a { to { rotate: @p(±1turn) }}
+    @keyframes o { @r(100%) { opacity: 0 } }
+  );
+  </style></css-doodle>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/css-doodle/0.38.3/css-doodle.min.js'></script>
+<div class="wrapper">
+	<div class="photobanner">
+  <img class="first" src="https://xatimg.com/image/G9aZLhJTghaK.png" alt="" />
+  <img src="https://xatimg.com/image/NVlH1z0f4nKF.jpg " alt="nanito" />
+  <img src="https://xatimg.com/image/8LbH5lPmEH1s.jpg " alt="lydia" />
+  <img src="https://xatimg.com/image/iGyY0rOtGkKN.jpg " alt="filó" />
+  <img src="https://xatimg.com/image/D5zkaWQ685U7.jpg " alt="lux" />
+  <img src="https://xatimg.com/image/qktmURudMDfz.jpg " alt="marga" />
+  <img src="https://xatimg.com/image/UzCmXkvuTQyz.jpg " alt="paulo" />
+  <img src="https://xatimg.com/image/CNK9BHZD4JiB.jpg " alt="adelaide" />
+  <img src="https://xatimg.com/image/UFdsiJCVo5T9.jpg " alt="anjo" />
+  <img src="https://xatimg.com/image/4txkTs4XC1Gu.jpg " alt="moreninha" />
+  <img src="https://xatimg.com/image/F0kPR63gfr4i.jpg " alt="dja" />
+  <img src="https://xatimg.com/image/8FB3ueoHs4rB.jpg " alt="pedro" />
+  <img src="https://xatimg.com/image/P9grH9FaUtNZ.jpg " alt="emi" />
+  <img src="https://xatimg.com/image/AU7d4tPIqzK7.jpg " alt="nadia" />
+  <img src="https://xatimg.com/image/V0kyQhtqKG1p.jpg " alt="josé rodrigues" />
+  <img src="https://xatimg.com/image/2tXqPY1Qty13.jpg " alt="patty" />
+  <img src="https://xatimg.com/image/ZTIKFaXsSdJs.jpg " alt="zeca" />
+  <img src="https://xatimg.com/image/vwrwZesYUSJe.gif " alt="boneca" /> 
+  <img src="https://xatimg.com/image/imvSUJEnnkY4.jpg " alt="carlos" />
+  <img src="https://xatimg.com/image/5oD6mKpJ191f.gif " alt="gif" />
+</div>
+</div>
+<script>
+
+    var message = "©arlos Copyright";
+
+    function clickIE4() {
+        if (event.button == 2) {
+            alert(message);
+            return false;
+        }
+    }
+
+    function clickNS4(e) {
+        if (document.layers || document.getElementById && !document.all) {
+            if (e.which == 2 || e.which == 3) {
+                alert(message);
+                return false;
+            }
+        }
+    }
+
+    if (document.layers) {
+        document.captureEvents(Event.MOUSEDOWN);
+        document.onmousedown = clickNS4;
+    } else if (document.all && !document.getElementById) {
+        document.onmousedown = clickIE4;
+    }
+
+    document.oncontextmenu = new Function("alert(message);return false")
+</script>
+<script>
+
+    function disableselect(e) {
+        return false
+    }
+    function reEnable() {
+        return true
+    }
+    document.onselectstart = new Function("return false")
+    if (window.sidebar) {
+        document.onmousedown = disableselect
+        document.onclick = reEnable
+    }
+</script>
+<script>
+        window.oncontextmenu = function () {
+            console.log("Right Click Disabled");
+            return false;
+        }
+    </script> 
+  
+</body>
+</html>
+
+  </body>
+  
+</html>
